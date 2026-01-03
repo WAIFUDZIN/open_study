@@ -1,0 +1,176 @@
+WAIFUDZIN LICENSE AGREEMENT
+(Version 1.0 — 2 January 2026)
+
+Preamble
+
+This License Agreement (the "Agreement") sets out the terms and conditions for the use of educational materials hosted in the WAIFUDZIN repository (the "Repository"). By accessing or using the Materials you accept and agree to be bound by this Agreement. If you do not accept these terms, you must stop using the Materials.
+
+1. Definitions
+
+- "Materials" means any articles, exercises, images, texts, code samples, presentations and other educational content placed in the Repository, including derivative works such as translations and adaptations.
+
+- "Author" means the natural or legal person who created a specific Material and contributed it to the Repository.
+
+- "WAIFUDZIN" means the owner and administrator of the Repository (https://github.com/waifudzin/open_study), contact email: just@vai-prog.ru.
+
+- "User" means any natural or legal person accessing or using the Materials in accordance with this Agreement.
+
+- "Commercial Use" means any use of the Materials intended for commercial advantage or monetary compensation, including inclusion into paid products or services.
+
+- "AI" means artificial intelligence systems, machine learning models, neural networks and related technologies used to process data.
+
+- "Snapshot Date" means the date on which a Material is considered current, as indicated within the Material.
+
+- "Contributor" means any individual who submits content to the Repository via pull requests, issues, or other contribution mechanisms.
+
+2. License Grant
+
+2.1. The Author and WAIFUDZIN retain all copyright and related rights in the Materials.
+
+2.2. WAIFUDZIN grants the User a non-exclusive, non-transferable, royalty-free, worldwide license to use the Materials only for the following purposes:
+
+- Viewing, reading, and personal educational use;
+- Quoting fragments with mandatory attribution to the Author and a link to the original Repository;
+- Adapting and translating Materials for non-commercial educational use, provided attribution to the Author and a link to the source are preserved.
+
+2.3. The license is granted for the full term of copyright unless otherwise stated herein.
+
+3. Contribution Process
+
+3.1. WAIFUDZIN welcomes contributions from Contributors, including original materials, translations and improvements.
+
+3.2. Contributions must be submitted through the Repository's official channels (pull requests, issues or procedures described in `CONTRIBUTING.md`).
+
+3.3. By submitting a contribution, the Contributor represents and warrants that they have all necessary rights to the submitted content and that they accept the terms of this Agreement. Contributors acknowledge that maintainers may reasonably modify submitted material.
+
+3.4. WAIFUDZIN reserves the right to accept, reject or request changes to any contribution based on quality and alignment with the Repository's purpose.
+
+4. Prohibitions and Restrictions
+
+4.1. Prohibition on AI training use
+
+Users shall not use the Materials for training, fine-tuning, creating datasets, extracting structured knowledge, or any other purpose connected to the development, improvement or operation of AI or machine learning systems without prior written consent from the Author and WAIFUDZIN. This prohibition includes automated scraping, reformatting, paraphrasing or using Materials as ground truth for evaluation unless authorized.
+
+4.2. Restrictions on commercial use
+
+Commercial use of the Materials is permitted only under the following conditions:
+- If the share of Repository Materials does not exceed 25% of the total monetized product or service content;
+- If the share is between 25% and 30% — only after prior written consent from WAIFUDZIN;
+- If the share exceeds 30% — prohibited without a separate license agreement with the Author and WAIFUDZIN.
+
+For the purposes of these thresholds, "volume" refers to aggregate textual, visual and structural content rather than merely word counts or file counts.
+
+4.2.1. Methodology for calculating "share"
+
+- For a single paid lesson L, the lesson share D_L is calculated as:
+  D_L = (volume of Repository Materials used in lesson L) / (total volume of content provided in lesson L).
+
+- For a course C composed of n lessons L1..Ln, the course share D_C is calculated as:
+  D_C = (Σ volume of Repository Materials used in Li for i=1..n) / (Σ total volume of content in Li for i=1..n).
+
+- Volume metrics may include word counts for text, number of images/slides, duration in minutes for audio/video, number of exercises/tests, or other measurable indicators. WAIFUDZIN may publish specific measurement rules (for example in `CONTRIBUTING.md`) and may refine metrics for particular content formats.
+
+- Thresholds (≤25%, 25–30%, >30%) apply both to per-lesson shares D_L and aggregated course shares D_C. Exceeding thresholds on either level triggers the consent or prohibition rules set out above.
+
+- In case of dispute, the parties shall exchange calculation data and may appoint an independent expert to resolve measurement disagreements.
+
+4.3. Attribution requirements
+
+Any embedding, aggregation, republication or redistribution of Materials (in whole or in part) must include:
+- the Author's name (or "WAIFUDZIN" if no Author is named);
+- a direct hyperlink to the original Repository page (e.g., https://github.com/waifudzin/open_study);
+- a statement that the material is distributed under the WAIFUDZIN License Agreement.
+
+4.4. Special restriction for large educational platforms
+
+Large educational organizations, MOOC providers, content aggregators and platforms with annual revenues from educational activities exceeding 50 million RUB or more than 10,000 paying learners are not allowed to use Materials commercially without prior written agreement with WAIFUDZIN and the Author. This restriction applies regardless of the amount of content used and may be waived only by written agreement.
+
+4.5. Compliance with law
+
+Users must comply with applicable Russian law, including but not limited to the Civil Code (Part IV), Federal Law No. 152-FZ "On Personal Data", consumer protection laws and unfair competition rules.
+
+4.6. Moderation and removal rights
+
+WAIFUDZIN may refuse, remove or restrict access to any Material that, in its reasonable judgment, violates law, contains personal data without consent, infringes third-party rights, or conflicts with Repository policies.
+
+5. Political neutrality and content principles
+
+5.1. WAIFUDZIN adheres to a policy of political neutrality.
+
+5.2. Materials should be fact-based, avoid partisan advocacy, not contain discriminatory statements, and provide balanced perspectives on controversial topics.
+
+6. Personal data and content responsibility
+
+6.1. Publication of Materials containing personal data is allowed only with the subject's explicit written consent or where permitted by law.
+
+6.2. Contributors bear legal responsibility for personal data in submitted content and are advised to anonymize or fictionalize personal data where possible.
+
+6.3. WAIFUDZIN will act to limit access, notify contributors and remove content if personal data is published without proper basis.
+
+6.4. WAIFUDZIN is not liable for damages resulting from unlawful publication of personal data by Contributors unless WAIFUDZIN had prior knowledge and failed to act.
+
+7. Permitted educational use
+
+Educational uses (classroom display, handouts, inclusion in study guides, homework, and recommendation as learning resources) are allowed without prior approval provided that attribution and source linking are preserved and that adaptations are not redistributed beyond the educational setting without consent.
+
+8. Translations and adaptations
+
+Translations and adaptations are permitted under the same attribution and non-AI-use conditions. Translators retain copyright in their translations but grant WAIFUDZIN a non-exclusive license to use translated works under this Agreement.
+
+9. Snapshot date and obsolescence
+
+Each Material must include a snapshot date indicating its currency. WAIFUDZIN and Authors do not warrant that Materials remain up-to-date and are not liable for decisions made solely based on outdated content.
+
+10. Warranties and disclaimer
+
+Materials are provided "as is" without warranties of accuracy, completeness, or fitness for a particular purpose. WAIFUDZIN, Authors and their representatives shall not be liable for direct, indirect, incidental or consequential damages arising from the use of Materials.
+
+11. Incentives for Contributors
+
+WAIFUDZIN may at its discretion provide rewards or recognition to Contributors. Such incentives are discretionary and do not create any obligation for future payments.
+
+12. Licensing requests and commercial inquiries
+
+Requests for uses outside the scope of this Agreement (commercial integration, AI training, bulk republication) must be submitted in writing to just@vai-prog.ru. Include a clear description of the requested use, the specific materials involved and contact details. Please include "[WAIFUDZIN]" in the subject line.
+
+13. Changes to the Agreement
+
+WAIFUDZIN may amend this Agreement. Changes take effect upon publication of the revised Agreement in the Repository. Continued use of Materials after publication constitutes acceptance of the updated terms.
+
+14. Termination and remedies
+
+14.1. In case of breach, the Author and/or WAIFUDZIN may demand cessation of infringing activity, removal of Materials and compensation under applicable law.
+
+14.2. WAIFUDZIN may terminate rights and publicly notify breaches for serious or repeated violations.
+
+15. Governing law and dispute resolution
+
+15.1. This Agreement is governed by the laws of the Russian Federation. Where this Agreement is silent, generally accepted principles of private international law and trade customs apply.
+
+15.2. Parties shall attempt mandatory pre-litigation dispute resolution. A party intending to sue must send a written notice with details of the claim and proposals for resolution. The recipient has 30 calendar days to respond.
+
+15.3. If the dispute is not resolved, it shall be brought before the competent courts of the Russian Federation at the location of WAIFUDZIN (Moscow), unless otherwise required by law.
+
+16. Miscellaneous
+
+16.1. This Agreement does not transfer rights to trademarks, patents or other rights not expressly granted.
+
+16.2. If any provision is invalid, remaining provisions continue in force.
+
+16.3. Notices to WAIFUDZIN must be sent to just@vai-prog.ru.
+
+16.4. Language and prevailing version
+
+16.4.1. In the event of any inconsistency or discrepancy between the Russian-language version of this Agreement and its English translation, the Russian-language version shall prevail. The English translation is provided for convenience and reference only and does not modify the legal effect of the Russian-language text.
+
+17. Code licensing
+
+17.1. Unless otherwise indicated in metadata for specific files, source code and executable artifacts contained in the Repository (for example under `src/`) are licensed under the GNU Affero General Public License v3.0 (AGPL v3).
+
+17.2. Educational content remains subject to this WAIFUDZIN License Agreement unless explicitly re-licensed.
+
+17.3. Contributors adding code must clearly indicate the intended license for their code; explicit per-file or per-directory license statements take precedence over general statements.
+
+Effective date: 2 January 2026
+
+WAIFUDZIN — Peer-to-peer education. Simple, quality, for everyone.

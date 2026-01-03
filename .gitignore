@@ -1,0 +1,8 @@
+.vscode/
+.vs/
+.idea/
+
+secret_files/
+*.log
+*.env
+*.local
